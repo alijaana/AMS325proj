@@ -1,0 +1,9 @@
+,rate_ratio,ci_low,ci_high,p
+Intercept,7.589,4.679,12.307,0.0
+C(weekday)[T.Monday],1.1,0.744,1.626,0.633
+C(weekday)[T.Thursday],1.087,0.735,1.607,0.676
+C(weekday)[T.Tuesday],0.886,0.598,1.313,0.546
+C(weekday)[T.Wednesday],0.926,0.626,1.37,0.702
+temp,0.995,0.988,1.002,0.153
+precip,1.461,0.967,2.207,0.072
+snow,1.777,0.948,3.329,0.073
